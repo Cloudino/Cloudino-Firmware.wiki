@@ -10,5 +10,37 @@ Configurations the server Orion Context Broker - FIWARE. Enter to the configurat
 ##Example
 
 
->Curl orion.lab.fi-ware.org:1026/ngsi10/contextEntities/MyHouse -X GET -s -S --header 'Content-Type: application/json' --header 'Accept: application/json' --header "X-Auth-Token: kvx0QWD8CEMd3Yl4B1Ugefnr6WcThI" | python -mjson.tool
+```
+Curl [orion.lab.fi-ware.org](https://orion.lab.fi-ware.org):1026/ngsi10/contextEntities/MyHouse -X GET -s -S --header 'Content-Type: application/json' --header 'Accept: application/json' --header "X-Auth-Token: kvx0QWD8CEMd3Yl4B1Ugefnr6WcThI" | python -mjson.tool
+```
 
+The example **MyHouse** send results
+
+```
+#include <Cloudino.h>
+#include <dht11.h>
+
+#define DHT11PIN 8
+
+Cloudino cdino;
+dht11 DHT11;
+
+void getSensor()
+{
+  int chk = DHT11.read(DHT11PIN);
+  cdino.post("temperature",String((float)DHT11.temperature,2));
+  cdino.post("humidity",String((float)DHT11.humidity,2));
+  cdino.print("Timer done!");
+}
+
+void setup()
+{
+  cdino.setInterval(10000,getSensor);
+  cdino.begin();
+}
+
+void loop()
+{
+  cdino.loop();
+}
+```
