@@ -12,7 +12,7 @@ Configurations the server Orion Context Broker - FIWARE. Enter to the configurat
 
 
 ```
-Curl [orion.lab.fi-ware.org](https://orion.lab.fi-ware.org):1026/ngsi10/contextEntities/MyHouse -X GET -s -S --header 'Content-Type: application/json' --header 'Accept: application/json' --header "X-Auth-Token: kvx0QWD8CEMd3Yl4B1Ugefnr6WcThI" | python -mjson.tool
+Curl https://orion.lab.fi-ware.org:1026/ngsi10/contextEntities/MyHouse -X GET -s -S --header 'Content-Type: application/json' --header 'Accept: application/json' --header "X-Auth-Token: kvx0QWD8CEMd3Yl4B1Ugefnr6WcThI" | python -mjson.tool
 ```
 
 The example **MyHouse** send results
