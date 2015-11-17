@@ -1,0 +1,1 @@
+Configurations the server Orion Context Broker - FIWARE. 
