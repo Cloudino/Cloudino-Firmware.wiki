@@ -6,6 +6,7 @@ Configurations the server Orion Context Broker - FIWARE. Enter to the configurat
 **User Token:** *(generate token fiware site, for example kvx0QWD8CEMd3Yl4B1Ugefnr6WcThI. That more information https://forge.fiware.org/plugins/mediawiki/wiki/fiware/index.php/Publish/Subscribe_Broker_-_Orion_Context_Broker_-_Quick_Start_for_Programmers )*<br>
 **Entity ID:** *(Instance name, for example “MyHouse”)*
 
+![OrionContextBrokerConfiguration](http://semanticwebbuilder.org.mx/imagesCloudino/OrionContextBrokerConfiguration.png)
 
 ##Example
 
