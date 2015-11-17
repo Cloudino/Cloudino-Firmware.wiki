@@ -1,12 +1,12 @@
 Configurations the server Orion Context Broker - FIWARE. Enter to the configuration Cloudino **"Context Broker Orion"**, define the next fields.
+<br><br>
 
-|**Active:** |*True*|
-|-----------------|:--------------------:|-----------------------------------:|
-|**DNS:** |*Orion.lab.fi-ware.org*|
-|**Port:**| *1026*|
-|**User Token:** |*(generate token fiware site, for example kvx0QWD8CEMd3Yl4B1Ugefnr6WcThI. That more information https://forge.fiware.org/plugins/mediawiki/wiki/fiware/index.php/Publish/Subscribe_Broker_-_Orion_Context_Broker_-_Quick_Start_for_Programmers )*|
-|**Entity ID:**| *(Instance name, for example “MyHouse”)*|
-
+**Active:** *True*<br><br>
+**DNS:** *Orion.lab.fi-ware.org* <br><br>
+**Port:** *1026*<br><br>
+**User Token:** *(generate token fiware site, for example kvx0QWD8CEMd3Yl4B1Ugefnr6WcThI. That more information https://forge.fiware.org/plugins/mediawiki/wiki/fiware/index.php/Publish/Subscribe_Broker_-_Orion_Context_Broker_-_Quick_Start_for_Programmers )*<br><br>
+**Entity ID:** *(Instance name, for example “MyHouse”)*<br><br>
+<br><br>
 ![OrionContextBrokerConfiguration](http://semanticwebbuilder.org.mx/imagesCloudino/OrionContextBrokerConfiguration.png)
 
 ##Example
@@ -15,9 +15,9 @@ Configurations the server Orion Context Broker - FIWARE. Enter to the configurat
 ```
 Curl https://orion.lab.fi-ware.org:1026/ngsi10/contextEntities/MyHouse -X GET -s -S --header 'Content-Type: application/json' --header 'Accept: application/json' --header "X-Auth-Token: kvx0QWD8CEMd3Yl4B1Ugefnr6WcThI" | python -mjson.tool
 ```
-
-The example **MyHouse** send results
-
+<br><br>
+####The example **MyHouse** send results
+<br><br>
 ```
 #include <Cloudino.h>
 #include <dht11.h>
